@@ -21,7 +21,7 @@
 
 Добавим свой макрос
 Укажем параметры обновления 5s и 50s
- ![alt text](img/macros_addpng.png)
+ ![alt text](Снимок экрана 2025-07-18 183508.png)
  Создаем item
  ![alt text](img/createitems.png)
  СоздаетДанные
